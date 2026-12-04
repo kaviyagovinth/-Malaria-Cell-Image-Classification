@@ -1,0 +1,8 @@
+venv/
+.venv/
+cell_images/
+__pycache__/
+*.pyc
+.vscode/
+*.keras
+*.h5
